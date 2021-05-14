@@ -1,7 +1,7 @@
-[Home](https://github.com/OctopyID/LaraInotify/wiki)
+1. [**Home**](https://github.com/OctopyID/LaraInotify/wiki)
 
-[Installation](https://github.com/OctopyID/LaraInotify/wiki/Installation)
+2. [**Installation**](https://github.com/OctopyID/LaraInotify/wiki/Installation)
 
-[Basic Usage](https://github.com/OctopyID/LaraInotify/wiki/BasicUsage)
+3. [**Basic Usage**](https://github.com/OctopyID/LaraInotify/wiki/BasicUsage)
 
-[Basic Usage](https://github.com/OctopyID/LaraInotify/wiki/AdvancedUsage)
+4. [**Advanced Usage**](https://github.com/OctopyID/LaraInotify/wiki/AdvancedUsage)
