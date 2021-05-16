@@ -35,7 +35,7 @@ use Octopy\Inotify\Contract\Watcher;
 class InotifyCommand extends Command
 {
     /**
-     * @return void
+     * @param Inotify $inotify
      */
     public function __construct(protected Inotify $inotify)
     {
