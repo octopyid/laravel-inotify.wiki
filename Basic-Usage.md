@@ -26,11 +26,11 @@ $inotify->watch();
 Sometimes you want to use dependency injection class instead of the classic way.
 
 ```php
-use Illuminate\Console\Command;use Octopy\Inotify\Inotify;
+use Octopy\Inotify\Inotify;
 use Octopy\Inotify\Contract\Event;
 use Octopy\Inotify\Contract\Watcher;
 
-class InotifyCommand extends Command
+class InotifyCommand extends \Illuminate\Console\Command
 {
     /**
      * @param Inotify $inotify
