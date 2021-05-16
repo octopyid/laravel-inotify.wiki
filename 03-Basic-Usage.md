@@ -21,8 +21,6 @@ $inotify = new Inotify('foo.txt', function (Event $event) {
 $inotify->watch();
 ```
 
-See : https://www.php.net/manual/en/inotify.constants.php for more events.
-
 ### Dependency Injection
 
 Sometimes you want to use dependency injection class instead of the classic way.
@@ -45,7 +43,7 @@ class InotifyCommand extends Command
     /**
      * Execute the console command.
      *
-     * @return int
+     * @return void
      */
     public function handle()
     {
@@ -66,5 +64,3 @@ class InotifyCommand extends Command
     }
 }
 ```
-
-See : https://www.php.net/manual/en/inotify.constants.php for more events.

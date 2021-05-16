@@ -2,6 +2,9 @@
 
 ## Defining Events
 
+See : [https://www.php.net/manual/en/inotify.constants.php](https://www.php.net/manual/en/inotify.constants.php) for
+more event constants.
+
 ### Group Events
 
 To define your event as a group:
@@ -29,7 +32,7 @@ $inotify->watch();
 
 ### Single Events
 
-You can simply write events when there is only one event you are using:
+You can simply write event when there is only one event you are using:
 
 ```php
 use Octopy\Inotify\Inotify;
@@ -62,7 +65,6 @@ $inotify = new Inotify('foo.txt', function (Event $event) {
         // do something
     });
 });
-
 
 $inotify->watch(function (ExecutedEvent $event) {
     if($event->is(IN_MODIFY)) {
